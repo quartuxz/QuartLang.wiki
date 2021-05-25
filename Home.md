@@ -13,10 +13,15 @@ AND ANYTHING else, which is to mean, your own user-created tags and data.
 ***
 THE KEYWORDS
 
+are in english and are self-axplanatory, however this is WIP.
 
 
 ***
 THE NON-KEYWORDS
 
+are all other english words that are not keywords*.
 
 
+***
+
+all the rest is, well, the things that are neither keywords nor not keywords, including data literals(numbers, strings, booleans[true,false]).
