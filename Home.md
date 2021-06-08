@@ -8,6 +8,8 @@ run : asks for a source file to lex, parse and execute.
 exit : exits the program.
 
 
+***
+
 
 
 THE LANGUAGE consists of a few very important keywords*
