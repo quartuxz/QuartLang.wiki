@@ -15,6 +15,8 @@ THE KEYWORDS
 
 are in english and are self-axplanatory, however this is WIP.
 
+RESULT/result : the result of the last operation, leaks through scopes/blocks.
+
 
 ***
 THE NON-KEYWORDS
