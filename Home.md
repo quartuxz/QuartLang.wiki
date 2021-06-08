@@ -1,6 +1,9 @@
 Welcome to the QuartLang(ISHLENG) wiki!
 
 
+***
+
+
 THE COMMAND LINE INTERFACE consists of a few commands:
 
 run : asks for a source file to lex, parse and execute.
