@@ -10,6 +10,8 @@ run : asks for a source file to lex, parse and execute.
 
 exit : exits the program.
 
+cls : clears the screen.
+
 
 ***
 
