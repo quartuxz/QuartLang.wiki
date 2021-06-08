@@ -26,4 +26,4 @@ are all other english words that are not keywords*.
 
 ***
 
-all the rest is, well, the things that are neither keywords nor not keywords, including data literals(numbers, strings, booleans[true,false]).
+all the rest is, well, the things that are neither keywords nor not keywords, including data literals(numbers, strings, booleans[true,false]) and tags for anything like functions and variables.
