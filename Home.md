@@ -38,6 +38,8 @@ IT/it : the last defined tag(with one of REFER/refer or DECLARE/declare);
 
 DECLARE/declare : declares a FUNCTION/function or a VARIABLE/variable (1st keyword after) with a tag (2nd keyword after)
 
+SET/set : sets a variable to an operand.
+
 
 
 
