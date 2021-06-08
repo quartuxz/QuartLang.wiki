@@ -30,7 +30,9 @@ THE KEYWORDS
 
 are in english and are self-axplanatory, however this is WIP.
 
-RESULT/result : the result of the last operation, leaks through scopes/blocks.
+RESULT/result : the result of the last operation, leaks through scopes/blocks;
+
+IT/it : the last defined tag(with one of REFER/refer or DECLARE/declare);
 
 
 ***
