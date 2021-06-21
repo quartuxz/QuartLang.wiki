@@ -13,8 +13,6 @@ cls : clears the screen.
 
 ***
 
-***
-
 
 
 THE LANGUAGE consists of a few very important keywords*
