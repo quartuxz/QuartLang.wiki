@@ -35,7 +35,7 @@ Key: an operand is a literal, tag(for a variable, function or binding), IT/it or
 
 RESULT/result : the result of the last operation, leaks through scopes/blocks;
 
-IT/it : the last defined tag(with one of REFER/refer or DECLARE/declare);
+IT/it : the last defined function or variable tag(with one of REFER/refer or DECLARE/declare);
 
 DECLARE/declare : declares a FUNCTION/function or a VARIABLE/variable (1st keyword after) with a tag (2nd keyword after)
 
