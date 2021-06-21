@@ -37,7 +37,7 @@ RESULT/result : the result of the last operation, leaks through scopes/blocks;
 
 IT/it : the last defined function or variable tag(with one of REFER/refer or DECLARE/declare);
 
-DECLARE/declare : declares a FUNCTION/function or a VARIABLE/variable (1st keyword after) with a tag (2nd keyword after)
+DECLARE/declare : takes either FUNCTION/function or VARIABLE/variable and then a tag that denotes the declared function or tag.
 
 SET/set : sets a variable to an operand.
 
