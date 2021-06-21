@@ -23,7 +23,7 @@ A LOT of not important non-keywords**
 
 AND ANYTHING else, which is to mean, your own user-created tags and data.
 
-THE LANGUAGE DOES NOT employ any non-alphabetical symbols for absolutely anything, so they can be used in any fashion and order within variable or function tags.
+THE LANGUAGE DOES NOT employ any non-alphabetical symbols for absolutely anything, so they can be used in any fashion and order within variablem, function or binding tags.
 
 ***
 THE KEYWORDS
