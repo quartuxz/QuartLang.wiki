@@ -58,7 +58,7 @@ operand; evaluates the truth of the predicate.
 
 IF/if : takes an operand and starts a block; the block is only executed if the operand is true
 
-FINALLY/finally : takes firstly one of END/end, REPEAT/repeat or GIVE/give: END/end just terminates the block without any action, REPEAT/repeat repeats the execution of the block given an operand treated as a condition and GIVE/give takes an operand that is to be given as a result to the caller of the function. Not recommended to use in functions.
+FINALLY/finally : takes firstly one of END/end, REPEAT/repeat or GIVE/give: END/end just terminates the block without any action, REPEAT/repeat repeats the execution of the block given an operand treated as a condition and GIVE/give takes an operand that is to be given as a result to the caller of the function.
 
 FLIP/flip: flips the operand passed to it. if it is a boolean it makes it false, if it is a numerical value is makes it negative.
 
